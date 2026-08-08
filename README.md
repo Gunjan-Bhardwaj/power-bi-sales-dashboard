@@ -79,7 +79,7 @@ I’m focused on building interactive dashboards, scalable data models, and busi
 
 ## 🤝 Let's Connect
 
-💼 **LinkedIn:** Add your LinkedIn profile here
+💼 **LinkedIn: (https://www.linkedin.com/in/gunjan-bharadwaj-2189a31b4/
 
 📧 **Email: Gunjan.uim2012@gmail.com
 
